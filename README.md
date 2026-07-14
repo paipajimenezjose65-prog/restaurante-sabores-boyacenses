@@ -1,4 +1,4 @@
-# 🍽️ Restaurante Sabores Boyacenses
+# Restaurante Sabores Boyacenses
 
 ## Descripción
 
@@ -21,7 +21,7 @@ Sabores Boyacenses es un sitio web estático desarrollado como práctica de Git 
 
 ## Estructura del proyecto
 
-```
+
 restaurante-sabores-boyacenses/
 │
 ├── index.html
@@ -36,11 +36,8 @@ restaurante-sabores-boyacenses/
 ├── css/
 │   └── estilos.css
 │
-├── js/
-│   └── script.js
-│
 └── img/
-```
+
 
 ## Funcionalidades
 
@@ -55,9 +52,9 @@ restaurante-sabores-boyacenses/
 ## Instalación
 
 1. Clonar el repositorio:
-   ```bash
+   bash
    git clone https://github.com/paipajimenezjose65-prog/restaurante-sabores-boyacenses.git
-   ```
+
 
 2. Abrir la carpeta del proyecto.
 
