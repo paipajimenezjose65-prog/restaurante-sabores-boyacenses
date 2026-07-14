@@ -1,0 +1,29 @@
+[33mcommit ce30b03a1b05ba6756a7f528c3219b283fed8317[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: josé paipa <paipajimenezjose54@gmail.com>
+Date:   Mon Jul 13 19:57:54 2026 -0500
+
+    se agrega la carpeta img y las imagenes del menu
+
+[33mcommit 0bf57f4806515d22b0e1b47a6376f775f1aacace[m
+Author: josé paipa <paipajimenezjose54@gmail.com>
+Date:   Mon Jul 13 19:31:18 2026 -0500
+
+    se agrega la carpeta css y se crea el archivo estilos
+
+[33mcommit 1019dc066801a32385d14eb8d863ab701fd1a972[m
+Author: josé paipa <paipajimenezjose54@gmail.com>
+Date:   Mon Jul 13 19:05:14 2026 -0500
+
+    se agregó la página de reservas y se modificó el index.html para incluir un enlace a la página de reservas. Además, se agregaron opciones adicionales en el formulario de reservas para permitir más personas.
+
+[33mcommit 4ad7645d19a097c3fd26e54b45c12dac57c3f1c4[m
+Author: josé paipa <paipajimenezjose54@gmail.com>
+Date:   Mon Jul 13 18:58:07 2026 -0500
+
+    se agrega la seccion de bebidas
+
+[33mcommit 99d85dc3f75d486771da036ead2f96c87027dc17[m
+Author: josé paipa <paipajimenezjose54@gmail.com>
+Date:   Mon Jul 13 18:55:39 2026 -0500
+
+    Se agrega sa seccion nosotros
